@@ -353,7 +353,7 @@ private fun CenterResultSection(
             transitionSpec = {
                 if (targetState != null) {
                     fadeIn(
-                        animationSpec = tween(durationMillis = 250, delayMillis = 300)
+                        animationSpec = tween(durationMillis = 200, delayMillis = 200)
                     ).togetherWith(
                         fadeOut(
                             animationSpec = tween(durationMillis = 200, delayMillis = 50)
