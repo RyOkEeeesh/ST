@@ -1,0 +1,120 @@
+<resources>
+    <!-- アプリ基本情報 -->
+    <string name="app_name">m目並べ</string>
+    <string name="app_subtitle">n×nマス 拡張まるばつゲーム</string>
+    <string name="app_description">3×3の定番まるばつから15×15の五目並べまで自由にカスタマイズ</string>
+
+    <!-- ホーム画面 -->
+    <string name="home_local_match">ローカル対戦</string>
+    <string name="home_local_match_desc">1台の端末で2人交互に対戦</string>
+    <string name="home_cpu_match">CPU対戦</string>
+    <string name="home_cpu_match_desc">3段階の強さのAIと対戦</string>
+    <string name="home_rules">ルール説明</string>
+    <string name="home_stats_title">対戦成績</string>
+    <string name="home_stats_detail_button">詳細・リセット</string>
+    <string name="home_stats_local_summary">ローカル: ○ %1$d勝 / × %2$d勝 / 分 %3$d</string>
+    <string name="home_stats_cpu_summary">CPU通算: %1$d勝 %2$d敗 %3$d分</string>
+    <string name="stats_dialog_title">対戦成績の詳細</string>
+    <string name="stats_cpu_row">%1$s: %2$d勝 %3$d敗 %4$d分</string>
+    <string name="stats_local_row">○の勝ち: %1$d / ×の勝ち: %2$d / 引き分け: %3$d</string>
+    <string name="stats_reset_button">成績をリセット</string>
+    <string name="stats_reset_confirm_title">成績をリセットしますか？</string>
+    <string name="stats_reset_confirm_message">これまでのローカル対戦・CPU対戦の記録がすべて0に戻ります。</string>
+    <string name="common_close">閉じる</string>
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_confirm_ok">実行する</string>
+    <string name="common_back">戻る</string>
+
+    <!-- 対戦設定画面 -->
+    <string name="settings_title_local">ローカル対戦の設定</string>
+    <string name="settings_title_cpu">CPU対戦の設定</string>
+    <string name="settings_section_presets">プリセット</string>
+    <string name="preset_standard_3x3">3×3・3目 (標準)</string>
+    <string name="preset_5x4">5×5・4目</string>
+    <string name="preset_gomoku_15x5">15×15・5目 (五目並べ風)</string>
+    <string name="settings_board_size_label">盤面サイズ n</string>
+    <string name="settings_board_size_value">%1$d × %1$d</string>
+    <string name="settings_win_length_label">勝利に必要な個数 m</string>
+    <string name="settings_win_length_value">%1$d個並び</string>
+    <string name="settings_win_length_fixed">3個並び (n=3のため固定)</string>
+    <string name="settings_decrease_n_cd">盤面サイズnを減らす</string>
+    <string name="settings_increase_n_cd">盤面サイズnを増やす</string>
+    <string name="settings_decrease_m_cd">勝利個数mを減らす</string>
+    <string name="settings_increase_m_cd">勝利個数mを増やす</string>
+    <string name="settings_first_turn_label">先手</string>
+    <string name="first_turn_o">○</string>
+    <string name="first_turn_x">×</string>
+    <string name="first_turn_random">ランダム</string>
+    <string name="settings_overline_title">ちょうどm個のみ勝ち（長連無効）</string>
+    <string name="settings_overline_on_desc">ON: ちょうど%1$d個並んだときのみ勝ち（%2$d個以上は継続）</string>
+    <string name="settings_overline_off_desc">OFF: %1$d個以上連続して並んだら勝ち（通常ルール）</string>
+    <string name="settings_cpu_section">CPU対戦オプション</string>
+    <string name="settings_player_mark_label">自分の記号</string>
+    <string name="settings_turn_order_you_first">あなたは【先手 (%1$s)】、CPUは【後手 (%2$s)】です</string>
+    <string name="settings_turn_order_cpu_first">あなたは【後手 (%1$s)】、CPUは【先手 (%2$s)】です</string>
+    <string name="settings_turn_order_random">あなたの記号は【%1$s】、先手・後手は開始時にランダム決定</string>
+    <string name="settings_cpu_difficulty_label">CPUの強さ</string>
+    <string name="difficulty_easy">かんたん</string>
+    <string name="difficulty_normal">ふつう</string>
+    <string name="difficulty_hard">つよい</string>
+    <string name="settings_feedback_section">サウンド・振動</string>
+    <string name="settings_sound_label">効果音</string>
+    <string name="settings_haptics_label">振動（ハプティクス）</string>
+    <string name="settings_start_game">スタート</string>
+
+    <!-- ゲーム画面 -->
+    <string name="game_summary_format">%1$d×%1$d / %2$d目</string>
+    <string name="game_summary_exact_badge">ちょうど%1$d目</string>
+    <string name="game_summary_cpu_badge">CPU: %1$s</string>
+    <string name="game_turn_local">%1$s の手番</string>
+    <string name="game_turn_player">あなた（%1$s）の手番</string>
+    <string name="game_turn_cpu_thinking">考え中…</string>
+    <string name="game_move_counter">%1$d 手目</string>
+    <string name="game_zoom_hint">ピンチで拡大縮小・ドラッグで移動できます</string>
+    <string name="game_zoom_in_48dp">拡大</string>
+    <string name="game_zoom_out">縮小</string>
+    <string name="game_zoom_reset">全体表示</string>
+    <string name="game_show_result_dialog">結果を表示</string>
+    <string name="game_undo">ひとつ戻す</string>
+    <string name="game_restart">最初から</string>
+    <string name="game_to_menu">メニューへ</string>
+    <string name="game_toggle_sound_cd">効果音の切り替え</string>
+
+    <!-- 結果ダイアログ -->
+    <string name="result_o_wins">○の勝ち</string>
+    <string name="result_x_wins">×の勝ち</string>
+    <string name="result_draw">引き分け</string>
+    <string name="result_cpu_you_won">あなたの勝利です！</string>
+    <string name="result_cpu_you_lost">CPUの勝利です</string>
+    <string name="result_cpu_draw">盤面がすべて埋まりました</string>
+    <string name="result_local_subtitle">全 %1$d 手で決着</string>
+    <string name="result_play_again">もう一度(同じ設定)</string>
+    <string name="result_change_settings">設定を変える</string>
+    <string name="result_back_to_menu">メニューへ</string>
+    <string name="result_inspect_board">閉じて盤面を確認する</string>
+
+    <!-- 確認ダイアログ -->
+    <string name="confirm_restart_title">最初からやり直しますか？</string>
+    <string name="confirm_restart_message">現在の対局を破棄し、同じ設定で盤面を初期化します。</string>
+    <string name="confirm_restart_ok">最初から</string>
+    <string name="confirm_leave_title">ゲームを中断しますか？</string>
+    <string name="confirm_leave_message">対局の途中です。画面を離れると現在の盤面は破棄されます。</string>
+    <string name="confirm_leave_ok">終了して戻る</string>
+
+    <!-- アクセシビリティ（TalkBack用） -->
+    <string name="cell_cd_empty">%1$d行%2$d列、空きマス</string>
+    <string name="cell_cd_marked">%1$d行%2$d列、%3$s</string>
+    <string name="cell_cd_marked_last">%1$d行%2$d列、%3$s、直前の手</string>
+    <string name="cell_cd_marked_win">%1$d行%2$d列、%3$s、勝ちライン</string>
+
+    <!-- ルール説明画面 -->
+    <string name="rules_title">ルール説明</string>
+    <string name="rules_basic_title">1. 基本ルール</string>
+    <string name="rules_basic_body">○と×の2人のプレイヤーが交互に空きマスをタップして石（記号）を置きます。\n縦・横・斜め（右下・左下）のいずれかの一直線上に、同じ記号が「m個」連続して並んだ時点でそのプレイヤーの勝ちとなります。すべてのマスが埋まっても勝者が決まらない場合は引き分けです。</string>
+    <string name="rules_nm_title">2. 盤面サイズ n と勝利個数 m</string>
+    <string name="rules_nm_body">盤面サイズ n（3〜15）は縦横のマスの数、勝利個数 m（3〜n）は勝つために必要な連続数を表します。\n・n=3, m=3：定番の三目並べ\n・n=5, m=4：中盤の駆け引きが楽しい拡張ルール\n・n=15, m=5：五目並べ相当の本格盤面</string>
+    <string name="rules_overline_title">3. 長連（m個超え）の扱い</string>
+    <string name="rules_overline_body">設定画面で2つのルールを切り替えられます。\n・「m個以上で勝ち」（初期値）：m個より多く同時に並んだ場合（長連）も勝ちになります。\n・「ちょうどm個のみ勝ち」：ぴったりm個並んだときのみ勝ちとなり、m+1個以上つながった場合は勝ちにならず対局が続きます。</string>
+    <string name="rules_controls_title">4. 便利な操作とCPU対戦</string>
+    <string name="rules_controls_body">・ひとつ戻す：ローカル対戦では直前の1手、CPU対戦では自分とCPUの2手分を巻き戻せます。\n・ズーム＆パン：大きい盤面では2本指のピンチ操作や拡大ボタンで拡大し、ドラッグで2軸スクロールできます。\n・CPUの強さ：「かんたん」「ふつう」「つよい」の3段階から選べます。</string>
+</resources>
